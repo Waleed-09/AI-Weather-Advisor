@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Enabled Weather Forecast - COMSATS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Weather Advisor</h1>
+        <p class="ai-desc">
+            This AI-enabled system analyzes real-time weather data, provides smart insights, supports voice input, and delivers useful tips for planning your day.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter City Name (e.g., Islamabad)">
+            <button id="get-result" onclick="getWeather()">Get Forecast & Advice</button>
+            <button class="voice-btn" onclick="startVoice()">🎤 Speak</button>
+        </div>
+
+        <div class="weather-results">
+            <div id="weather-data" class="info-card">
+                <h2>Current Weather</h2>
+                <p>Enter a city name to get the latest forecast.</p>
+            </div>
+            
+            <div id="ai-advice" class="info-card ai-response">
+                <h2>AI Insight & Advice</h2>
+                <p>AI will analyze the data and provide actionable advice here.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
