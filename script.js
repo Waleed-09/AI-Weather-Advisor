@@ -60,7 +60,7 @@ function generateAIAdvice(temp, condition, city, humidity, wind) {
 
 async function getWeather() {
     const city = document.getElementById("city-input").value.trim();
-    const key = "0243a9ced49e22e02e948e6c30975347";
+    const key = "0243a9ced49e22e02e948e6c--------";
 
     const weatherEl = document.getElementById("weather-data");
     const aiEl = document.getElementById("ai-advice");
